@@ -16,6 +16,8 @@
 		4D76D6EB28BACAAE001FF9EE /* mymonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D76D6EA28BACAAE001FF9EE /* mymonTests.swift */; };
 		4D76D6F528BACAAE001FF9EE /* mymonUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D76D6F428BACAAE001FF9EE /* mymonUITests.swift */; };
 		4D76D6F728BACAAE001FF9EE /* mymonUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D76D6F628BACAAE001FF9EE /* mymonUITestsLaunchTests.swift */; };
+		4D76D70528BACAE6001FF9EE /* SwiftUIWebView in Frameworks */ = {isa = PBXBuildFile; productRef = 4D76D70428BACAE6001FF9EE /* SwiftUIWebView */; };
+		4D76D70728BACB28001FF9EE /* WebViewTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D76D70628BACB28001FF9EE /* WebViewTest.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -36,6 +38,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		4D71CA5D2D976E6C00A62A53 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		4D76D6D128BACAAD001FF9EE /* mymon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = mymon.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4D76D6D428BACAAD001FF9EE /* mymonApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = mymonApp.swift; sourceTree = "<group>"; };
 		4D76D6D628BACAAD001FF9EE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -48,6 +51,8 @@
 		4D76D6F028BACAAE001FF9EE /* mymonUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = mymonUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		4D76D6F428BACAAE001FF9EE /* mymonUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = mymonUITests.swift; sourceTree = "<group>"; };
 		4D76D6F628BACAAE001FF9EE /* mymonUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = mymonUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		4D76D70628BACB28001FF9EE /* WebViewTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewTest.swift; sourceTree = "<group>"; };
+		4DC0B29C2D87990E00CAF7BD /* mymon.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = mymon.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -55,6 +60,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4D76D70528BACAE6001FF9EE /* SwiftUIWebView in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -98,7 +104,10 @@
 		4D76D6D328BACAAD001FF9EE /* mymon */ = {
 			isa = PBXGroup;
 			children = (
+				4D71CA5D2D976E6C00A62A53 /* Info.plist */,
+				4DC0B29C2D87990E00CAF7BD /* mymon.entitlements */,
 				4D76D6D428BACAAD001FF9EE /* mymonApp.swift */,
+				4D76D70628BACB28001FF9EE /* WebViewTest.swift */,
 				4D76D6D628BACAAD001FF9EE /* ContentView.swift */,
 				4D76D6D828BACAAE001FF9EE /* Assets.xcassets */,
 				4D76D6DD28BACAAE001FF9EE /* Persistence.swift */,
@@ -149,6 +158,9 @@
 			dependencies = (
 			);
 			name = mymon;
+			packageProductDependencies = (
+				4D76D70428BACAE6001FF9EE /* SwiftUIWebView */,
+			);
 			productName = mymon;
 			productReference = 4D76D6D128BACAAD001FF9EE /* mymon.app */;
 			productType = "com.apple.product-type.application";
@@ -197,7 +209,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1340;
-				LastUpgradeCheck = 1340;
+				LastUpgradeCheck = 1630;
 				TargetAttributes = {
 					4D76D6D028BACAAD001FF9EE = {
 						CreatedOnToolsVersion = 13.4.1;
@@ -221,6 +233,10 @@
 				Base,
 			);
 			mainGroup = 4D76D6C828BACAAD001FF9EE;
+			packageReferences = (
+				4D76D70328BACAE6001FF9EE /* XCRemoteSwiftPackageReference "swiftui-webview" */,
+				4D883CE82DB70D1700C06806 /* XCRemoteSwiftPackageReference "CalendarKit" */,
+			);
 			productRefGroup = 4D76D6D228BACAAD001FF9EE /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -264,6 +280,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				4D76D6DE28BACAAE001FF9EE /* Persistence.swift in Sources */,
+				4D76D70728BACB28001FF9EE /* WebViewTest.swift in Sources */,
 				4D76D6D728BACAAD001FF9EE /* ContentView.swift in Sources */,
 				4D76D6E128BACAAE001FF9EE /* mymon.xcdatamodeld in Sources */,
 				4D76D6D528BACAAD001FF9EE /* mymonApp.swift in Sources */,
@@ -337,8 +354,10 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = G7MV6H9KC4;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -397,8 +416,10 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = G7MV6H9KC4;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -422,12 +443,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = mymon/mymon.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"mymon/Preview Content\"";
-				DEVELOPMENT_TEAM = G7MV6H9KC4;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = mymon/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Please Allow Calendar Access";
+				INFOPLIST_KEY_NSHomeKitUsageDescription = "Please Allow HomeKit Access";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -440,9 +465,12 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.mark-clayton.mymon";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "appletvos appletvsimulator iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = "1,2,3";
 			};
 			name = Debug;
 		};
@@ -451,12 +479,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = mymon/mymon.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"mymon/Preview Content\"";
-				DEVELOPMENT_TEAM = G7MV6H9KC4;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = mymon/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Please Allow Calendar Access";
+				INFOPLIST_KEY_NSHomeKitUsageDescription = "Please Allow HomeKit Access";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -469,20 +501,21 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.mark-clayton.mymon";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "appletvos appletvsimulator iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = "1,2,3";
 			};
 			name = Release;
 		};
 		4D76D6FE28BACAAE001FF9EE /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = G7MV6H9KC4;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
@@ -498,11 +531,9 @@
 		4D76D6FF28BACAAE001FF9EE /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = G7MV6H9KC4;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
@@ -518,10 +549,8 @@
 		4D76D70128BACAAE001FF9EE /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = G7MV6H9KC4;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.mark-clayton.mymonUITests";
@@ -536,10 +565,8 @@
 		4D76D70228BACAAE001FF9EE /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = G7MV6H9KC4;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.mark-clayton.mymonUITests";
@@ -591,6 +618,33 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4D76D70328BACAE6001FF9EE /* XCRemoteSwiftPackageReference "swiftui-webview" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/globulus/swiftui-webview";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+		4D883CE82DB70D1700C06806 /* XCRemoteSwiftPackageReference "CalendarKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/richardtop/CalendarKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.11;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4D76D70428BACAE6001FF9EE /* SwiftUIWebView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4D76D70328BACAE6001FF9EE /* XCRemoteSwiftPackageReference "swiftui-webview" */;
+			productName = SwiftUIWebView;
+		};
+/* End XCSwiftPackageProductDependency section */
 
 /* Begin XCVersionGroup section */
 		4D76D6DF28BACAAE001FF9EE /* mymon.xcdatamodeld */ = {
